@@ -87,3 +87,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - **Việc đã làm** — Phụ trách Gói A. Mình đối chiếu các kiểm soát K1–K8 với các giai đoạn của vòng đời AI, phân loại phản hồi khảo sát và rà mức rủi ro của các hệ thống trong danh mục AI.
 - **Điều học được** — Một hệ thống có thể tác động lớn đến người dùng dù không thuộc danh mục rủi ro cao theo luật. Với DriverFast, mình cần đọc phạm vi áp dụng của từng mục trước khi xếp mức.
+
+### @dihnhuonq130104
+
+- **Việc đã làm** — Phụ trách Gói B. Mình phân tích 6 sự cố AI, xác định giai đoạn phát sinh rủi ro và dùng số liệu Lab A làm bằng chứng cho rủi ro của DriverFast trong risk register.
+- **Điều học được** — Một lỗi có thể lộ ra khi hệ thống chạy thật nhưng bắt nguồn từ lúc thu thập dữ liệu hoặc gán nhãn. Xác định đúng giai đoạn phát sinh giúp mình đặt biện pháp kiểm soát sớm hơn.
