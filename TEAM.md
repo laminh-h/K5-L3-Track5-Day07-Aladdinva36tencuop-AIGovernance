@@ -92,3 +92,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - **Việc đã làm** — Phụ trách Gói B. Mình phân tích 6 sự cố AI, xác định giai đoạn phát sinh rủi ro và dùng số liệu Lab A làm bằng chứng cho rủi ro của DriverFast trong risk register.
 - **Điều học được** — Một lỗi có thể lộ ra khi hệ thống chạy thật nhưng bắt nguồn từ lúc thu thập dữ liệu hoặc gán nhãn. Xác định đúng giai đoạn phát sinh giúp mình đặt biện pháp kiểm soát sớm hơn.
+
+### @nghongsan
+
+- **Việc đã làm** — Phụ trách Gói C. Mình ghi quyết định của nhóm cho 4 nguồn và 15 cột thuộc tính, lọc 23 hồ sơ đã phản đối để còn 977 hồ sơ từ `S1B_APP`, chạy script, đẩy bảng số liệu và tổng hợp câu 1–4 trong `lab-7.md`.
+- **Điều học được** — Bỏ cột giới tính khỏi đầu vào vẫn có thể để lại tín hiệu về giới. Trong tập này, `nam_kinh_nghiem` bị thiếu ở 25% hồ sơ nữ và 3% hồ sơ nam, nên ngay cả việc một ô bị trống cũng có thể trở thành biến đại diện.
