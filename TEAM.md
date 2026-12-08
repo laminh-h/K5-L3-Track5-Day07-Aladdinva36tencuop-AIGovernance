@@ -18,15 +18,15 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 ## Chia việc: 4 gói (mỗi bạn chọn một gói)
 
 > **Cách nhận việc:** điền tên GitHub vào cột "Người nhận" ở bảng dưới và vào bảng Thành viên, rồi commit và push.
-> Ai nhận trước thì được gói đó. Mỗi gói chiếm khoảng 20–28/100 điểm Lab 7. Các gói phụ thuộc nhau
+> Ai nhận trước thì được gói đó. Mỗi gói chiếm khoảng 20–29/100 điểm Lab 7, cộng phần capstone hoặc chốt cuối. Các gói phụ thuộc nhau
 > (xem mục "Thứ tự và phụ thuộc"), nên cả nhóm vẫn ngồi chung để thống nhất các quyết định quan trọng.
 
 | Gói | Người nhận | Việc | File phụ trách | Script tự kiểm | Điểm (RUBRIC) |
 |---|---|---|---|---|---:|
-| **A · Vòng đời & danh mục AI** | | Chu trình 1: đặt K1–K8 lên 7 giai đoạn, thêm M1, M2 · Lab B bước 7: phân loại 14 phản hồi khảo sát, thêm dòng shadow AI · Lab B bước 8: xếp mức theo Luật 134 / QĐ 33 / NĐ 142 · Ghi chép `lab-7.md` | `ngay-07/vong-doi.csv`, `ngay-07/khao-sat-phan-loai.csv`, `capstone/khung-ai/danh-muc-ai.csv`, `ngay-07/lab-7.md` | `kiem_vong_doi.py`, `kiem_khao_sat.py`, `kiem_danh_muc_ai.py` | 7 + 8 + 8 + 5 = 28 |
-| **B · Rủi ro AI & risk register** | | Chu trình 2: 6 sự cố (loại rủi ro, giai đoạn gốc, kiểm soát lẽ ra, `nhom_nist`, `muc_luat_vn`) · Lab B bước 9: risk register ≥ 8 rủi ro (có A10, một hệ thống tác động CAO khác, một shadow) · Capstone: mục "Quản trị AI" của Charter | `ngay-07/su-co.csv`, `ngay-07/risk-register.csv`, `capstone/van-hanh/charter-v0.md` | `kiem_su_co.py`, `kiem_risk_register.py`, `python3 -m labkit --capstone` | 8 + 12 = 20 (+ capstone) |
-| **C · Lab A: nguồn gốc & thuộc tính** | | Bước 1: quyết định 4 nguồn (`DUNG` / `DUNG_CO_DIEU_KIEN` / `LOAI`, căn cứ, `loc_bo`) · Bước 3: quyết định 15 cột (`KHOA` / `NHAN` / `DAC_TRUNG` / `KIEM_DINH` / `BO`) · Chạy script, đẩy file số liệu cho cả nhóm | `ngay-07/quyet-dinh-nguon.csv`, `ngay-07/quyet-dinh-thuoc-tinh.csv`, `ket-qua/so-lieu-datasheet.md` | `kiem_datasheet.py --bo-qua-datasheet` | 12 + 12 = 24 |
-| **D · Datasheet & yêu cầu kiểm được** | | Chu trình 3: Y1–Y4 (chỉ số, ngưỡng số, dữ liệu, owner là chức danh, nhịp) · Bước 2 + 4: viết 7 mục datasheet, mọi con số lấy từ `ket-qua/so-lieu-datasheet.md` · Bước 5: Kết luận + Y5, Y6 | `ngay-07/yeu-cau-kiem-duoc.csv`, `ngay-07/datasheet.md` | `kiem_yeu_cau_ai.py`, `kiem_datasheet.py` | 7 + 15 + 6 = 28 |
+| **A · Vòng đời & danh mục AI** | | Chu trình 1: đặt K1–K8 lên 7 giai đoạn, thêm M1, M2 · Lab B bước 7: phân loại 14 phản hồi khảo sát · **Danh mục AI: file hiện chỉ có dòng A01, phải tự thêm các hệ thống còn lại (10 tính năng trong `du-lieu/tinh-nang.csv` cộng các hệ thống như A10 DriverFast) và 4 dòng shadow (`shadow_ai = CO`), điền đủ 13 cột** · Lab B bước 8: xếp mức theo Luật 134 / QĐ 33 / NĐ 142 · **Chốt cuối** (xem bên dưới) | `ngay-07/vong-doi.csv`, `ngay-07/khao-sat-phan-loai.csv`, `capstone/khung-ai/danh-muc-ai.csv` | `kiem_vong_doi.py`, `kiem_khao_sat.py`, `kiem_danh_muc_ai.py`, `python3 -m labkit` | 7 + 8 + 8 = 23 (+ chốt cuối) |
+| **B · Rủi ro AI & risk register** | | Chu trình 2: 6 sự cố (loại rủi ro, giai đoạn gốc, kiểm soát lẽ ra, `nhom_nist`, `muc_luat_vn`) · Lab B bước 9: risk register ≥ 8 rủi ro (có A10, một hệ thống tác động CAO khác, một shadow; mã hệ thống khớp danh mục của Gói A) · Capstone: viết mục **"Quản trị AI"** của Charter | `ngay-07/su-co.csv`, `ngay-07/risk-register.csv`, `capstone/van-hanh/charter-v0.md` (mục Quản trị AI) | `kiem_su_co.py`, `kiem_risk_register.py`, `python3 -m labkit --capstone` | 8 + 12 = 20 (+ capstone) |
+| **C · Lab A: nguồn gốc, thuộc tính & ghi chép** | | Bước 1: quyết định 4 nguồn (`DUNG` / `DUNG_CO_DIEU_KIEN` / `LOAI`, căn cứ, `loc_bo`) · Bước 3: quyết định 15 cột (`KHOA` / `NHAN` / `DAC_TRUNG` / `KIEM_DINH` / `BO`) · Chạy script, đẩy file số liệu cho cả nhóm · **Ghi chép `lab-7.md`** (câu 1–3 về Lab A; câu 4 về mức luật lấy ý của Gói A; ghi nguồn mọi gợi ý từ trợ lý AI) | `ngay-07/quyet-dinh-nguon.csv`, `ngay-07/quyet-dinh-thuoc-tinh.csv`, `ket-qua/so-lieu-datasheet.md`, `ngay-07/lab-7.md` | `kiem_datasheet.py --bo-qua-datasheet` | 12 + 12 + 5 = 29 |
+| **D · Datasheet, yêu cầu & Charter cũ** | | Chu trình 3: Y1–Y4 (chỉ số, ngưỡng số, dữ liệu, owner là chức danh, nhịp) · Bước 2 + 4: viết 7 mục datasheet, mọi con số lấy từ `ket-qua/so-lieu-datasheet.md` · Bước 5: Kết luận + Y5, Y6 · **Sau buổi: chép các mục Ngày 2–6 của Charter từ fork Ngày 6** (RACI, catalog, chất lượng, phân loại, bảo vệ dữ liệu cá nhân, kể cả phần sửa theo phản hồi Checkpoint 1) | `ngay-07/yeu-cau-kiem-duoc.csv`, `ngay-07/datasheet.md`, `capstone/van-hanh/charter-v0.md` (các mục Ngày 2–6) | `kiem_yeu_cau_ai.py`, `kiem_datasheet.py` | 7 + 15 + 6 = 28 (+ capstone) |
 
 ### Thứ tự và phụ thuộc
 
@@ -35,13 +35,30 @@ Gói C (nguồn → số liệu) ──► Gói D (datasheet, kết luận, Y5�
         │                          │
         └──► số liệu Lab A ──► Gói B (bằng chứng có số cho rủi ro A10)
 Gói A (danh mục, mức luật, shadow) ──► Gói B (risk register, Charter)
-Mọi gói ──► Gói A tổng hợp lab-7.md ──► cả nhóm chạy `python3 -m labkit` trước khi push
+Gói A, B, D ──► Gói C tổng hợp lab-7.md
+Mọi gói ──► Gói A chốt cuối: `python3 -m labkit` + `--capstone` ──► push lần cuối
 ```
 
 1. **Gói C làm trước bước 1 (nguồn)**, push `ket-qua/so-lieu-datasheet.md` sớm để Gói D và Gói B có số.
 2. **Gói A làm xong danh mục, có cả shadow AI, trước Lab B bước 9**, để Gói B biết mã hệ thống khi viết risk register.
 3. Các quyết định quan trọng (giữ hay loại nguồn nào, bỏ cột nào, kết luận datasheet) **cả nhóm thảo luận và chốt chung**. Người phụ trách gói chỉ ghi vào file và giải trình.
-4. Mỗi người tự chạy script của gói mình đến khi không còn `✗`. Ai dùng gợi ý từ trợ lý AI thì ghi nguồn vào `lab-7.md` (theo RULES.md).
+4. Mỗi người tự chạy script của gói mình đến khi không còn `✗`. Ai dùng gợi ý từ trợ lý AI thì báo Gói C để ghi nguồn vào `lab-7.md` (theo RULES.md).
+5. Gói B và Gói D cùng sửa `charter-v0.md` nhưng ở hai mục khác nhau. Người thứ hai nhớ `git pull --rebase` trước khi sửa.
+
+### Chốt cuối trước khi nộp (Gói A phụ trách)
+
+- [ ] `python3 -m labkit` in `Sẵn sàng nộp` (không còn `✗` ở mọi file Lab 7)
+- [ ] `python3 -m labkit --capstone` đạt mục "Quản trị AI" của Charter (hạn 23:59 cùng ngày)
+- [ ] `ket-qua/so-lieu-datasheet.md` đã được push và là bản chạy **sau khi** chốt nguồn (số trong datasheet khớp file này)
+- [ ] Mã hệ thống trong `risk-register.csv` khớp `danh-muc-ai.csv`; owner ở mọi file là chức danh nghiệp vụ
+- [ ] Push lần cuối lên `main` và báo cả nhóm
+
+### Việc cá nhân: ai cũng phải tự làm, không chia được
+
+- [ ] Phiếu ra lớp (trên giấy, cuối buổi, handout 19)
+- [ ] Bài cá nhân tối đa 400 chữ trên LMS, trước buổi Ngày 8 (handout 19; chọn một hệ thống trong danh mục, **không** chọn DriverFast)
+- [ ] Mục INDIVIDUAL ở cuối file này: một việc đã làm và một điều học được
+- [ ] Nộp **link fork** của nhóm trên LMS (mỗi người tự nộp)
 
 ### Lưu ý chung (bị trừ điểm ở mọi bài)
 
