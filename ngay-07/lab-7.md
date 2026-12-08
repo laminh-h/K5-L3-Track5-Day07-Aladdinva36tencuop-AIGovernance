@@ -1,6 +1,6 @@
 # Lab 7: ghi chép của nhóm
 
-**Nhóm:** …   **Thành viên có mặt:** …
+**Nhóm:** Aladdinva36tencuop   **Thành viên có mặt:** laminh-h, nghongsan, Thuydesign, dihnhuonq130104
 
 ## Ba câu hỏi
 1. Nguồn dữ liệu nào nhóm tranh luận lâu nhất trước khi quyết định? Điều gì làm nhóm chốt? …
