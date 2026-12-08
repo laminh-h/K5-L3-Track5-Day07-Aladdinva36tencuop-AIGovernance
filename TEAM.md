@@ -10,10 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | Gói A |
-| 2 | | | | Gói B |
-| 3 | | | | Gói C |
-| 4 | | | | Gói D |
+| 1 | laminh-h | | | Gói A (+ chốt cuối) |
+| 2 | dihnhuonq130104 | | | Gói B (+ mục Quản trị AI của Charter) |
+| 3 | nghongsan | | | Gói C |
+| 4 | Thuydesign | | | Gói D (+ các mục Ngày 2–6 của Charter) |
 
 ## Chia việc: 4 gói (mỗi bạn chọn một gói)
 
@@ -23,10 +23,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | Gói | Người nhận | Việc | File phụ trách | Script tự kiểm | Điểm (RUBRIC) |
 |---|---|---|---|---|---:|
-| **A · Vòng đời & danh mục AI** | | Chu trình 1: đặt K1–K8 lên 7 giai đoạn, thêm M1, M2 · Lab B bước 7: phân loại 14 phản hồi khảo sát · **Danh mục AI: file hiện chỉ có dòng A01, phải tự thêm các hệ thống còn lại (10 tính năng trong `du-lieu/tinh-nang.csv` cộng các hệ thống như A10 DriverFast) và 4 dòng shadow (`shadow_ai = CO`), điền đủ 13 cột** · Lab B bước 8: xếp mức theo Luật 134 / QĐ 33 / NĐ 142 · **Chốt cuối** (xem bên dưới) | `ngay-07/vong-doi.csv`, `ngay-07/khao-sat-phan-loai.csv`, `capstone/khung-ai/danh-muc-ai.csv` | `kiem_vong_doi.py`, `kiem_khao_sat.py`, `kiem_danh_muc_ai.py`, `python3 -m labkit` | 7 + 8 + 8 = 23 (+ chốt cuối) |
-| **B · Rủi ro AI & risk register** | | Chu trình 2: 6 sự cố (loại rủi ro, giai đoạn gốc, kiểm soát lẽ ra, `nhom_nist`, `muc_luat_vn`) · Lab B bước 9: risk register ≥ 8 rủi ro (có A10, một hệ thống tác động CAO khác, một shadow; mã hệ thống khớp danh mục của Gói A) · Capstone: viết mục **"Quản trị AI"** của Charter | `ngay-07/su-co.csv`, `ngay-07/risk-register.csv`, `capstone/van-hanh/charter-v0.md` (mục Quản trị AI) | `kiem_su_co.py`, `kiem_risk_register.py`, `python3 -m labkit --capstone` | 8 + 12 = 20 (+ capstone) |
-| **C · Lab A: nguồn gốc, thuộc tính & ghi chép** | | Bước 1: quyết định 4 nguồn (`DUNG` / `DUNG_CO_DIEU_KIEN` / `LOAI`, căn cứ, `loc_bo`) · Bước 3: quyết định 15 cột (`KHOA` / `NHAN` / `DAC_TRUNG` / `KIEM_DINH` / `BO`) · Chạy script, đẩy file số liệu cho cả nhóm · **Ghi chép `lab-7.md`** (câu 1–3 về Lab A; câu 4 về mức luật lấy ý của Gói A; ghi nguồn mọi gợi ý từ trợ lý AI) | `ngay-07/quyet-dinh-nguon.csv`, `ngay-07/quyet-dinh-thuoc-tinh.csv`, `ket-qua/so-lieu-datasheet.md`, `ngay-07/lab-7.md` | `kiem_datasheet.py --bo-qua-datasheet` | 12 + 12 + 5 = 29 |
-| **D · Datasheet, yêu cầu & Charter cũ** | | Chu trình 3: Y1–Y4 (chỉ số, ngưỡng số, dữ liệu, owner là chức danh, nhịp) · Bước 2 + 4: viết 7 mục datasheet, mọi con số lấy từ `ket-qua/so-lieu-datasheet.md` · Bước 5: Kết luận + Y5, Y6 · **Sau buổi: chép các mục Ngày 2–6 của Charter từ fork Ngày 6** (RACI, catalog, chất lượng, phân loại, bảo vệ dữ liệu cá nhân, kể cả phần sửa theo phản hồi Checkpoint 1) | `ngay-07/yeu-cau-kiem-duoc.csv`, `ngay-07/datasheet.md`, `capstone/van-hanh/charter-v0.md` (các mục Ngày 2–6) | `kiem_yeu_cau_ai.py`, `kiem_datasheet.py` | 7 + 15 + 6 = 28 (+ capstone) |
+| **A · Vòng đời & danh mục AI** | laminh-h | Chu trình 1: đặt K1–K8 lên 7 giai đoạn, thêm M1, M2 · Lab B bước 7: phân loại 14 phản hồi khảo sát · **Danh mục AI: file hiện chỉ có dòng A01, phải tự thêm các hệ thống còn lại (10 tính năng trong `du-lieu/tinh-nang.csv` cộng các hệ thống như A10 DriverFast) và 4 dòng shadow (`shadow_ai = CO`), điền đủ 13 cột** · Lab B bước 8: xếp mức theo Luật 134 / QĐ 33 / NĐ 142 · **Chốt cuối** (xem bên dưới) | `ngay-07/vong-doi.csv`, `ngay-07/khao-sat-phan-loai.csv`, `capstone/khung-ai/danh-muc-ai.csv` | `kiem_vong_doi.py`, `kiem_khao_sat.py`, `kiem_danh_muc_ai.py`, `python3 -m labkit` | 7 + 8 + 8 = 23 (+ chốt cuối) |
+| **B · Rủi ro AI & risk register** | dihnhuonq130104 | Chu trình 2: 6 sự cố (loại rủi ro, giai đoạn gốc, kiểm soát lẽ ra, `nhom_nist`, `muc_luat_vn`) · Lab B bước 9: risk register ≥ 8 rủi ro (có A10, một hệ thống tác động CAO khác, một shadow; mã hệ thống khớp danh mục của Gói A) · Capstone: viết mục **"Quản trị AI"** của Charter | `ngay-07/su-co.csv`, `ngay-07/risk-register.csv`, `capstone/van-hanh/charter-v0.md` (mục Quản trị AI) | `kiem_su_co.py`, `kiem_risk_register.py`, `python3 -m labkit --capstone` | 8 + 12 = 20 (+ capstone) |
+| **C · Lab A: nguồn gốc, thuộc tính & ghi chép** | nghongsan | Bước 1: quyết định 4 nguồn (`DUNG` / `DUNG_CO_DIEU_KIEN` / `LOAI`, căn cứ, `loc_bo`) · Bước 3: quyết định 15 cột (`KHOA` / `NHAN` / `DAC_TRUNG` / `KIEM_DINH` / `BO`) · Chạy script, đẩy file số liệu cho cả nhóm · **Ghi chép `lab-7.md`** (câu 1–3 về Lab A; câu 4 về mức luật lấy ý của Gói A; ghi nguồn mọi gợi ý từ trợ lý AI) | `ngay-07/quyet-dinh-nguon.csv`, `ngay-07/quyet-dinh-thuoc-tinh.csv`, `ket-qua/so-lieu-datasheet.md`, `ngay-07/lab-7.md` | `kiem_datasheet.py --bo-qua-datasheet` | 12 + 12 + 5 = 29 |
+| **D · Datasheet, yêu cầu & Charter cũ** | Thuydesign | Chu trình 3: Y1–Y4 (chỉ số, ngưỡng số, dữ liệu, owner là chức danh, nhịp) · Bước 2 + 4: viết 7 mục datasheet, mọi con số lấy từ `ket-qua/so-lieu-datasheet.md` · Bước 5: Kết luận + Y5, Y6 · **Sau buổi: chép các mục Ngày 2–6 của Charter từ fork Ngày 6** (RACI, catalog, chất lượng, phân loại, bảo vệ dữ liệu cá nhân, kể cả phần sửa theo phản hồi Checkpoint 1) | `ngay-07/yeu-cau-kiem-duoc.csv`, `ngay-07/datasheet.md`, `capstone/van-hanh/charter-v0.md` (các mục Ngày 2–6) | `kiem_yeu_cau_ai.py`, `kiem_datasheet.py` | 7 + 15 + 6 = 28 (+ capstone) |
 
 ### Thứ tự và phụ thuộc
 
@@ -74,10 +74,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy | Người soát |
 |---|---|---|---|---|
-| Chu trình 1 · vòng đời AI | (Gói A) | | | |
-| Chu trình 2 · rủi ro AI | (Gói B) | | | |
-| Chu trình 3 · yêu cầu kiểm được | (Gói D) | | | |
-| Lab 7 | (Gói C / D) | | | |
+| Chu trình 1 · vòng đời AI | laminh-h (Gói A) | nghongsan | Thuydesign | dihnhuonq130104 |
+| Chu trình 2 · rủi ro AI | dihnhuonq130104 (Gói B) | Thuydesign | laminh-h | nghongsan |
+| Chu trình 3 · yêu cầu kiểm được | Thuydesign (Gói D) | dihnhuonq130104 | nghongsan | laminh-h |
+| Lab 7 | nghongsan (Gói C) / Thuydesign (Gói D) | dihnhuonq130104 | dihnhuonq130104 | laminh-h |
 
 ## INDIVIDUAL
 
