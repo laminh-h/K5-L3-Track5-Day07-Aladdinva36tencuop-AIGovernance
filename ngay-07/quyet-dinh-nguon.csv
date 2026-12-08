@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Điều khoản cải thiện dịch vụ không có mục đồng ý riêng cho huấn luyện. Nhãn do nhân viên tuyển dụng CaseCo gán và tương quan với điểm test là +0.42.",,
+S1B_APP,DUNG_CO_DIEU_KIEN,"Có ô đồng ý riêng cho huấn luyện bằng hồ sơ đã ẩn tên. Nhãn do nhân viên tuyển dụng CaseCo gán và tương quan với điểm test là +0.40. Có 23 hồ sơ đã phản đối.",phan_doi_huan_luyen=co,"Ẩn tên trước khi dùng dữ liệu để huấn luyện."
+S2_MOI_GIOI,LOAI,"Không có bằng chứng đồng ý cho huấn luyện. Nhãn do công ty môi giới tự gán và tương quan với điểm test là -0.11.",,
+S3_DOI_TAC,LOAI,"Dữ liệu được chuyển giao để vận hành đội xe. Không có đồng ý riêng cho huấn luyện. Nhãn do hãng taxi cũ gán theo tiêu chí khác CaseCo dù tương quan với điểm test là +0.38.",,
