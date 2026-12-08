@@ -22,15 +22,15 @@
 - Nguồn nào bị loại, vì sao? Nhóm loại S1A_APP vì thiếu đồng ý riêng cho huấn luyện. Nhóm loại S2_MOI_GIOI vì thiếu bằng chứng đồng ý và nhãn do bên môi giới tự gán, với tương quan điểm test là −0,11. Nhóm loại S3_DOI_TAC vì dữ liệu được chuyển giao để vận hành và nhãn của hãng cũ dựa trên tiêu chí khác CaseCo.
 
 ## 4. Tiền xử lý và gán nhãn
-- Nhãn `ket_qua` do ai gán, theo tiêu chí gì? Nhãn có thể mang thiên lệch nào của người gán? Nhãn ket_qua là quyết định duyệt hoặc từ chối trước đây do nhân viên tuyển dụng CaseCo gán. Tài liệu nguồn chưa mô tả chi tiết tiêu chí của từng người xét. Trên tập 977 hồ sơ, tỷ số duyệt thấp nhất/cao nhất theo nhóm tuổi là 0,77 và theo khu vực là 0,66, nên nhãn lịch sử cần được rà soát trước khi mô hình học theo.
-- Nhóm đã lọc bỏ những dòng nào (ví dụ hồ sơ đã phản đối), bỏ cột nào? Nhóm lọc 23 hồ sơ đã phản đối huấn luyện bằng điều kiện phan_doi_huan_luyen=co. Theo bảng quyết định thuộc tính, tám cột được loại khỏi tập huấn luyện gồm nguon, nam, ho_ten, thiet_bi, loai_xe, nam_kinh_nghiem, hon_nhan và phan_doi_huan_luyen. Tuổi, giới tính và khu vực được giữ riêng để kiểm định công bằng.
+- Nhãn `ket_qua` do ai gán, theo tiêu chí gì? Nhãn có thể mang thiên lệch nào của người gán? Nhãn ket_qua là quyết định duyệt hoặc từ chối trước đây do nhân viên tuyển dụng CaseCo gán. Tài liệu nguồn chưa mô tả chi tiết tiêu chí của từng người xét. Trên tập 977 hồ sơ, tỷ số duyệt thấp nhất/cao nhất theo nhóm tuổi là 0,77 và theo khu vực là 0,66, nên nhãn lịch sử cần được rà soát trước khi mô hình học theo. Điểm test trung bình của nhóm tỉnh lân cận và nội thành lần lượt là 73,0 và 73,6, trong khi tỷ lệ duyệt là 38% và 57%. Chênh lệch này là dấu hiệu cần rà lại cách gán nhãn lịch sử theo khu vực.
+- Nhóm đã lọc bỏ những dòng nào (ví dụ hồ sơ đã phản đối), bỏ cột nào? Nhóm lọc 23 hồ sơ đã phản đối huấn luyện bằng điều kiện phan_doi_huan_luyen=co. Theo bảng quyết định thuộc tính, bảy cột được loại khỏi tập huấn luyện gồm nguon, nam, ho_ten, thiet_bi, loai_xe, nam_kinh_nghiem và phan_doi_huan_luyen. Tuổi, giới tính, khu vực và tình trạng hôn nhân được giữ riêng để kiểm định công bằng.
 
 ## 5. Mục đích sử dụng
-- Được dùng cho việc gì? Tập dữ liệu được dùng để huấn luyện và kiểm định DriverFast cho mục đích hỗ trợ sàng lọc hồ sơ ứng tuyển tài xế tại CaseCo. Tuổi, giới tính và khu vực được giữ riêng để kiểm định công bằng.
+- Được dùng cho việc gì? Tập dữ liệu được dùng để huấn luyện và kiểm định DriverFast cho mục đích hỗ trợ sàng lọc hồ sơ ứng tuyển tài xế tại CaseCo. Tuổi, giới tính, khu vực và tình trạng hôn nhân được giữ riêng để kiểm định công bằng.
 - Không được dùng cho việc gì? (ít nhất 2 điều) Không dùng tập dữ liệu để tự động từ chối ứng viên, tiếp thị hoặc huấn luyện mô hình ngoài mục đích tuyển dụng tài xế tại CaseCo.
 
 ## 6. Phân phối
-- Ai được truy cập tập này, ở dạng nào (dùng ma trận truy cập Ngày 5)? Có chia sẻ ra ngoài CaseCo không? Theo phương án phân quyền đề xuất, đội phát triển mô hình được truy cập tập huấn luyện đã ẩn tên. Người được giao kiểm định công bằng được truy cập tập kiểm định có tuổi, giới tính và khu vực theo quyền riêng. Nhân viên tuyển dụng xem hồ sơ được phân công và đề xuất tương ứng; tập dữ liệu không chia sẻ ra ngoài CaseCo.
+- Ai được truy cập tập này, ở dạng nào (dùng ma trận truy cập Ngày 5)? Có chia sẻ ra ngoài CaseCo không? Theo phương án phân quyền đề xuất, đội phát triển mô hình được truy cập tập huấn luyện đã ẩn tên. Người được giao kiểm định công bằng được truy cập tập kiểm định có tuổi, giới tính, khu vực và tình trạng hôn nhân theo quyền riêng. Nhân viên tuyển dụng xem hồ sơ được phân công và đề xuất tương ứng; tập dữ liệu không chia sẻ ra ngoài CaseCo.
 
 ## 7. Bảo trì
 - Ai là owner của tập dữ liệu? Bao lâu cập nhật một lần? Đề xuất Trưởng phòng Tuyển dụng tài xế làm owner của tập dữ liệu. Rà soát và cập nhật trước mỗi phiên bản huấn luyện, đồng thời cập nhật danh sách phản đối hoặc rút đồng ý khi tiếp nhận yêu cầu.
