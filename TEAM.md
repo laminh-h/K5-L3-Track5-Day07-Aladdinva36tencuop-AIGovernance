@@ -97,3 +97,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - **Việc đã làm** — Phụ trách Gói C. Mình ghi quyết định của nhóm cho 4 nguồn và 15 cột thuộc tính, lọc 23 hồ sơ đã phản đối để còn 977 hồ sơ từ `S1B_APP`, chạy script, đẩy bảng số liệu và tổng hợp câu 1–4 trong `lab-7.md`.
 - **Điều học được** — Bỏ cột giới tính khỏi đầu vào vẫn có thể để lại tín hiệu về giới. Trong tập này, `nam_kinh_nghiem` bị thiếu ở 25% hồ sơ nữ và 3% hồ sơ nam, nên ngay cả việc một ô bị trống cũng có thể trở thành biến đại diện.
+
+### @Thuydesign
+
+- **Việc đã làm** — Phụ trách Gói D. Mình viết Y1–Y4 theo chỉ số, ngưỡng, dữ liệu, owner và nhịp kiểm, rồi dùng bảng số liệu sau lọc để tổng hợp datasheet DriverFast.
+- **Điều học được** — Yêu cầu “mô hình phải công bằng” chỉ kiểm tra được khi nhóm xác định rõ đo gì, dùng dữ liệu nào và ai chịu trách nhiệm. Ví dụ, Y1 dùng ngưỡng 0,8 cho tỷ số đề xuất duyệt giữa nhóm thấp nhất và nhóm cao nhất, kiểm tra trước mỗi phiên bản.
