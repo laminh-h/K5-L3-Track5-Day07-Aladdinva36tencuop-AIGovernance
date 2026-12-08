@@ -83,7 +83,7 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @laminh-h
 
-- Việc đã làm:
-- Điều học được:
+- **Việc đã làm** — Phụ trách Gói A. Mình đối chiếu các kiểm soát K1–K8 với các giai đoạn của vòng đời AI, phân loại phản hồi khảo sát và rà mức rủi ro của các hệ thống trong danh mục AI.
+- **Điều học được** — Một hệ thống có thể tác động lớn đến người dùng dù không thuộc danh mục rủi ro cao theo luật. Với DriverFast, mình cần đọc phạm vi áp dụng của từng mục trước khi xếp mức.
