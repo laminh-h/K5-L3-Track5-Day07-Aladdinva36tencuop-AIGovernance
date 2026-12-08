@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 07
 
 - **Tên nhóm**: Aladdinva36tencuop
-- **Lớp**
+- **Lớp**: K5 · L3 · Track 5
 - **Nhóm đọc chéo datasheet của chúng tôi**: TuHuyBao - 2A202604021
 
 ## Thành viên

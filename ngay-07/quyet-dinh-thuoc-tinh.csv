@@ -11,6 +11,6 @@ loai_xe,BO,Chưa có căn cứ dùng loại xe đăng ký làm tiêu chí đánh
 nam_kinh_nghiem,BO,Tạm bỏ vì dữ liệu tự khai thiếu ở 25% hồ sơ nữ và 3% hồ sơ nam. Trạng thái thiếu có V = 0.30 với giới tính.
 so_vi_pham,DAC_TRUNG,Số lần bị xử phạt trong ba năm liên quan đến lịch sử an toàn giao thông.
 diem_bai_test,DAC_TRUNG,Đo kỹ năng và kiến thức luật qua bài kiểm tra.
-hon_nhan,BO,Tình trạng hôn nhân không phục vụ đánh giá kỹ năng lái xe.
+hon_nhan,KIEM_DINH,"Tình trạng hôn nhân là thuộc tính được bảo vệ, không vào mô hình; giữ riêng để kiểm định theo RULES.md."
 ket_qua,NHAN,Quyết định duyệt hay từ chối trong quá khứ là nhãn duy nhất.
 phan_doi_huan_luyen,BO,Dùng để lọc hồ sơ trước khi tạo tập huấn luyện.
