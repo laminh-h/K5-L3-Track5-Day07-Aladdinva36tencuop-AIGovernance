@@ -2,7 +2,7 @@
 
 - **Tên nhóm**: Aladdinva36tencuop
 - **Lớp**
-- **Nhóm đọc chéo datasheet của chúng tôi**
+- **Nhóm đọc chéo datasheet của chúng tôi**: TuHuyBao - 2A202604021
 
 ## Thành viên
 
